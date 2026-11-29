@@ -30,12 +30,14 @@ O roadmap é dividido por etapas. As caixas são marcadas conforme os conhecimen
 
 ### Consolidação prática
 
+- [x] [Lista 0 — Exercícios da Faculdade](./lista_00_faculdade/): coletânea complementar de 139 exercícios acadêmicos, distribuídos em 11 listas, abrangendo lógica de programação, estruturas condicionais, repetição, vetores, matrizes, tuplas, dicionários e funções. Destinada à pratica e consolidação dos fundamentos de Python.
 - [x] Lista 1: exercícios básicos de lógica.
 - [x] Lista 2: desafios práticos combinando os fundamentos.
 - [x] Lista 3: funções, parâmetros, retornos, `*args`, `**kwargs` e documentação.
 - [x] Projeto de console: Gerenciador de Despesas.
 - [x] Fundamentos de Git e GitHub.
 - [x] Ambientes virtuais com `venv` e gerenciamento de pacotes com `pip`.
+
 
 ## 🟡 Fase 1: Python Aplicado a Dados & SQL Básico
 
