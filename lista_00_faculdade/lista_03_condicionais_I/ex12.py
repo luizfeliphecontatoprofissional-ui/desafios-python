@@ -36,3 +36,34 @@ while True:
             break
     except ValueError:
         print("Digite um valor válido.")
+
+# Resolução alternativa utilizando dicionário.
+# Essa abordagem reduz a quantidade de condições e facilita
+# a manutenção do código.
+# A resolução com if/elif foi mantida como principal
+# por ser o conteúdo estudado nesta lista.
+#numeros = {
+#    0: "Zero",
+#    1: "Um",
+#    2: "Dois",
+#    3: "Três",
+#    4: "Quatro",
+#    5: "Cinco",
+#    6: "Seis",
+#    7: "Sete",
+#    8: "Oito",
+#    9: "Nove"
+#}
+
+#while True:
+#    try:
+#        num = int(input("Digite um número inteiro (entre 0 e 9): "))
+
+#        if num in numeros:
+#            print(numeros[num])
+#            break
+#        else:
+#            print("Valor inválido.")
+
+#    except ValueError:
+#        print("Digite um valor válido.")
