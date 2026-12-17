@@ -1,0 +1,18 @@
+while True:
+    try:
+        print("=== VERIFICADOR DE ANO BISSEXTO ===\n")
+        ano = int(input("Digite um ano: "))
+
+        if ano % 4 == 0:
+            if ano % 100 == 0:
+                if ano % 400 == 0:
+                    print(f"{ano} é bissexto")
+                else:
+                    print(f"{ano} não é bissexto.")
+            else:
+                print(f"{ano} é bissexto.")
+        else:
+            print(f"{ano} não é bissexto.")
+        break
+    except ValueError:
+        print("Insira um ano válido.")
